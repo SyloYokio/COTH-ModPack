@@ -1,0 +1,36 @@
+{
+	x: 1.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Дробим, дробим...",
+	text: [
+		"Измельчитель очень нужен для получения платины, которая понадобится в будущем, ну и  конечно, чтобы удваивать руду.",
+		"Советую дробить алюминий, а не сразу переплавлять, т.к его понадобится большое кол-во для контейнеров. А эти контейнеры - ключ к выживанию на сборке"
+	],
+	dependencies: [
+		"2dcbcfe3"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "2eab0eb8",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 1s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}]
+}

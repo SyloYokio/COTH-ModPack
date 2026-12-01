@@ -1,0 +1,19 @@
+{
+	x: -1.5d,
+	y: 4.5d,
+	dependencies: [
+		"bd4c2e25"
+	],
+	tasks: [{
+		uid: "28fd968b",
+		type: "item",
+		items: [{
+			id: "techguns:steam_chestplate",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

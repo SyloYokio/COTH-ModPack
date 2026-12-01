@@ -1,0 +1,19 @@
+{
+	x: -7.0d,
+	y: 0.5d,
+	shape: "octagon",
+	dependencies: [
+		"bd9f114f"
+	],
+	tasks: [{
+		uid: "08e20488",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_helmet",
+			Damage: 26s,
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

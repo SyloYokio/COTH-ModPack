@@ -1,0 +1,27 @@
+{
+	title: "Получение кислорода",
+	icon: "galacticraftcore:collector",
+	x: 2.0d,
+	y: 2.0d,
+	description: "Мне срочно нужен O2",
+	text: [
+		"В космосе же нужно как-то дышать?"
+	],
+	dependencies: [
+		"cf92e2d8"
+	],
+	tasks: [{
+		uid: "2c040722",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:collector"
+		}]
+	},
+	{
+		uid: "2a4f3b47",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_compressor"
+		}]
+	}]
+}

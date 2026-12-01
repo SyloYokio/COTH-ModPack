@@ -1,0 +1,37 @@
+{
+	title: "Ядра",
+	x: 4.5d,
+	y: 1.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"897266de"
+	],
+	tasks: [{
+		uid: "20eafdb7",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 44"
+		}]
+	},
+	{
+		uid: "2790e7e3",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 43"
+		}]
+	}],
+	rewards: [{
+		uid: "5b9822b5",
+		type: "item",
+		item: "appliedenergistics2:material 1 44",
+		count: 6
+	},
+	{
+		uid: "97048d42",
+		type: "item",
+		item: "appliedenergistics2:material 1 43",
+		count: 6
+	}]
+}

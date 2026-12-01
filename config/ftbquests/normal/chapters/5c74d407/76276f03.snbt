@@ -1,0 +1,15 @@
+{
+	disable_toast: true,
+	x: -5.5d,
+	y: -8.0d,
+	dependencies: [
+		"ec172fa7"
+	],
+	tasks: [{
+		uid: "aea24c46",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:crafting"
+		}]
+	}]
+}

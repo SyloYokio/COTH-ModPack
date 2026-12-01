@@ -1,0 +1,14 @@
+{
+	x: -2.0d,
+	y: 10.5d,
+	dependencies: [
+		"ca1ef733"
+	],
+	tasks: [{
+		uid: "9d4a8958",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:item_basic_asteroids 1 5"
+		}]
+	}]
+}

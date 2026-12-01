@@ -1,0 +1,18 @@
+{
+	x: 0.0d,
+	y: 8.5d,
+	text: [
+		"Именно столько метеоритного железа нужно для ракеты 2-го уровня"
+	],
+	dependencies: [
+		"36acf2f1"
+	],
+	tasks: [{
+		uid: "0f5eb2cd",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:meteoric_iron_raw"
+		}],
+		count: 28L
+	}]
+}

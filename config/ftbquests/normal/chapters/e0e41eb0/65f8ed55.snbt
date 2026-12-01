@@ -1,0 +1,18 @@
+{
+	x: 4.5d,
+	y: 0.0d,
+	text: [
+		"Выполнение 7 операций за раз!"
+	],
+	dependencies: [
+		"a1da62c4"
+	],
+	tasks: [{
+		uid: "87e7c9ac",
+		type: "item",
+		items: [{
+			item: "mekanism:tierinstaller 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

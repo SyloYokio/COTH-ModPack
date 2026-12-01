@@ -1,0 +1,18 @@
+{
+	x: 2.0d,
+	y: 7.0d,
+	description: "Скорее загружай топливо!",
+	text: [
+		"        Спасение близко"
+	],
+	dependencies: [
+		"d25ea69c"
+	],
+	tasks: [{
+		uid: "04ae29f6",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:fuel_loader"
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	x: 3.0d,
+	y: 9.0d,
+	text: [
+		"В нем вы сможете производить тритий, но только днём"
+	],
+	dependencies: [
+		"2c5dba19"
+	],
+	tasks: [{
+		uid: "f11c88a1",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 1"
+		}],
+		ignore_nbt: 1b
+	}]
+}

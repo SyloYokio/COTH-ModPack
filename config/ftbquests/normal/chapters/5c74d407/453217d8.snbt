@@ -1,0 +1,20 @@
+{
+	x: -6.0d,
+	y: 0.5d,
+	shape: "octagon",
+	dependencies: [
+		"bd9f114f",
+		"dbd745be"
+	],
+	tasks: [{
+		uid: "eb30d9f2",
+		type: "item",
+		items: [{
+			id: "ic2:quantum_chestplate",
+			Damage: 26s,
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

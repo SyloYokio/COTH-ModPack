@@ -1,0 +1,25 @@
+{
+	x: -4.0d,
+	y: -1.5d,
+	description: "Оружие российского производства",
+	text: [
+		"Начальный автомат хорошо показывающий себя в бою"
+	],
+	dependencies: [
+		"0dc26c74"
+	],
+	tasks: [{
+		uid: "b18404cd",
+		type: "item",
+		items: [{
+			id: "techguns:ak47",
+			tag: {
+				ammo: 30s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -3.5d,
+	y: 7.5d,
+	dependencies: [
+		"a44d2d49"
+	],
+	tasks: [{
+		uid: "fcb42e29",
+		type: "item",
+		items: [{
+			id: "techguns:t3_power_leggings",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

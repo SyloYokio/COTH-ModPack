@@ -1,0 +1,21 @@
+{
+	x: -7.5d,
+	y: -3.0d,
+	text: [
+		"Он вмещает в себя 250 вёдер"
+	],
+	dependencies: [
+		"272a9ee6",
+		"71024616"
+	],
+	tasks: [{
+		uid: "24a9a9e0",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:reservoir",
+			Damage: 4s,
+			tag: {}
+		}],
+		ignore_nbt: 1b
+	}]
+}

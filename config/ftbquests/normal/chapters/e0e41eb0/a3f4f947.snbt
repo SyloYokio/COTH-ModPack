@@ -1,0 +1,14 @@
+{
+	x: 1.5d,
+	y: -2.0d,
+	dependencies: [
+		"33ec0190"
+	],
+	tasks: [{
+		uid: "725b9887",
+		type: "item",
+		items: [{
+			item: "mekanism:teleportationcore"
+		}]
+	}]
+}

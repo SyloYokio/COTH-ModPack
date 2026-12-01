@@ -1,0 +1,2 @@
+//mods.thermalexpansion.Centrifuge.addRecipe(WeightedItemStack[] outputs, IItemStack input, ILiquidStack fluid, int energy);
+mods.thermalexpansion.Centrifuge.addRecipe([(<thermalfoundation:material> * 2) % 100, <additionalitems:manganese> % 75], <minecraft:iron_ore>, null, 15000);

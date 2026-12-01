@@ -1,0 +1,29 @@
+{
+	title: "Обработка руды 1 к 5",
+	x: 9.0d,
+	y: 6.0d,
+	description: "Лучшая обработка",
+	text: [
+		"Чтобы обрабатывать руду 1 к 5 потребуется серная кислота"
+	],
+	dependencies: [
+		"58f7caf2",
+		"d21b1d3d"
+	],
+	tasks: [{
+		uid: "138f698b",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 6"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "29bb90f1",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 7"
+		}],
+		ignore_nbt: 1b
+	}]
+}

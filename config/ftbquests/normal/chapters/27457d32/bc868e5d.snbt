@@ -1,0 +1,21 @@
+{
+	x: -2.5d,
+	y: 0.0d,
+	description: "Накормите этих паразитов свинцом",
+	text: [
+		"Цепь производства пороха в измельчителе:",
+		"Булыжник-->Гравий-->Кремень-->",
+		"Порох."
+	],
+	dependencies: [
+		"325da0e0"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "e1ff8f8b",
+		type: "item",
+		items: [{
+			item: "techguns:basicmachine"
+		}]
+	}]
+}

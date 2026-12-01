@@ -1,0 +1,15 @@
+{
+	x: 0.5d,
+	y: -1.5d,
+	description: "Пора начать индустриализацию!",
+	text: [
+		"Первый механизм для получения стали"
+	],
+	tasks: [{
+		uid: "0c5907c5",
+		type: "item",
+		items: [{
+			item: "techguns:simplemachine 1 11"
+		}]
+	}]
+}

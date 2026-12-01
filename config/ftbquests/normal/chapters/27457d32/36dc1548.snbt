@@ -1,0 +1,14 @@
+{
+	x: -10.0d,
+	y: 1.5d,
+	dependencies: [
+		"a34eac75"
+	],
+	tasks: [{
+		uid: "a8e7c42d",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 118"
+		}]
+	}]
+}

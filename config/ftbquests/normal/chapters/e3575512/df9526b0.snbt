@@ -1,0 +1,28 @@
+{
+	icon: "galacticraftcore:refinery",
+	x: 2.0d,
+	y: 4.0d,
+	description: "Очистим твою душу",
+	text: [
+		""
+	],
+	dependencies: [
+		"b225d54e"
+	],
+	tasks: [{
+		uid: "8ea51634",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:refinery"
+		}]
+	},
+	{
+		uid: "61eaab39",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oil_canister_partial 1 1001"
+		}],
+		count: 2L,
+		ignore_nbt: 1b
+	}]
+}

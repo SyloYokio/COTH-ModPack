@@ -1,0 +1,19 @@
+{
+	x: 6.0d,
+	y: 9.0d,
+	dependencies: [
+		"ed7f681d"
+	],
+	tasks: [{
+		uid: "98c001f9",
+		type: "item",
+		items: [{
+			id: "mekanism:machineblock",
+			Damage: 7s,
+			tag: {
+				recipeType: 5
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

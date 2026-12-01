@@ -1,0 +1,53 @@
+{
+	title: "Получение серной кислоты",
+	icon: "mekanism:otherdust 1 3",
+	x: 9.0d,
+	y: 4.0d,
+	text: [
+		"Производство серной кислоты, откроет вам путь к обработке руды 1 к 5!  Лучшее соотношение обработки руды на данной сборке"
+	],
+	dependencies: [
+		"dc4894bb"
+	],
+	tasks: [{
+		uid: "7e72fb37",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "93ae0506",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "4485d26c",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 2"
+		}],
+		count: 2L,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "49c13e4d",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 12"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d51f674b",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 4"
+		}],
+		ignore_nbt: 1b
+	}]
+}

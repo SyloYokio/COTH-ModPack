@@ -1,0 +1,24 @@
+{
+	x: -1.0d,
+	y: 1.0d,
+	shape: "square",
+	description: "Пакуем чемоданы",
+	text: [
+		""
+	],
+	dependencies: [
+		"cc695dbc"
+	],
+	tasks: [{
+		uid: "e9889dae",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 337"
+		}]
+	}],
+	rewards: [{
+		uid: "64f37131",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

@@ -1,0 +1,15 @@
+{
+	x: -2.5d,
+	y: -1.5d,
+	description: "Шестеренки всякие",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "c1f06d0a",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 57"
+		}]
+	}]
+}

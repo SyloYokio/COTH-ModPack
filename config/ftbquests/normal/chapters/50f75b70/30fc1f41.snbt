@@ -1,0 +1,19 @@
+{
+	x: 0.0d,
+	y: -7.5d,
+	shape: "square",
+	text: [
+		"Это улучшение увеличивает производство энергии"
+	],
+	dependencies: [
+		"2195244b"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "2120b02c",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 512"
+		}]
+	}]
+}

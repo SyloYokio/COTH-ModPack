@@ -1,0 +1,26 @@
+{
+	title: "Путь к нержавейке",
+	icon: "additionalitems:stainlessdust",
+	x: -1.0d,
+	y: 3.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"c853aded"
+	],
+	tasks: [{
+		uid: "cffe076d",
+		type: "item",
+		items: [{
+			item: "additionalitems:chrome"
+		}]
+	},
+	{
+		uid: "8c0c467e",
+		type: "item",
+		items: [{
+			item: "additionalitems:manganese"
+		}]
+	}]
+}

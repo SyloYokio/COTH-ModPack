@@ -1,0 +1,18 @@
+{
+	x: -5.5d,
+	y: 4.5d,
+	description: "Ячейки для брони и оружия",
+	text: [
+		"Для её зарядки понадобится зарядная станция."
+	],
+	dependencies: [
+		"f2d4a68a"
+	],
+	tasks: [{
+		uid: "91bf7624",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 30"
+		}]
+	}]
+}

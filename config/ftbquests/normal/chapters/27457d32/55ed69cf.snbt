@@ -1,0 +1,26 @@
+{
+	x: -5.5d,
+	y: 0.0d,
+	description: "АЛАХ АКБААР!!",
+	text: [
+		"Не забудь включить безопасный режим на X, дабы не взорвать всё к хренам",
+		"А вообще это обязательно, иначе базу взорвать свою можете"
+	],
+	dependencies: [
+		"74098756"
+	],
+	tasks: [{
+		uid: "2585e234",
+		type: "item",
+		items: [{
+			id: "techguns:rocketlauncher",
+			tag: {
+				ammo: 1s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

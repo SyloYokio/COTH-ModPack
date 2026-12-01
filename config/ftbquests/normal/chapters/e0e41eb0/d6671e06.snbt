@@ -1,0 +1,19 @@
+{
+	x: 1.5d,
+	y: -3.0d,
+	description: "Дико копает",
+	text: [
+		"Шахтёр копает руду в радиусе 2 чанков максимум. Значения можно выставлять в самом шахтёре"
+	],
+	dependencies: [
+		"a3f4f947"
+	],
+	tasks: [{
+		uid: "c958bbac",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 4"
+		}],
+		ignore_nbt: 1b
+	}]
+}

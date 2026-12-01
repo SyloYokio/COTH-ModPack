@@ -1,0 +1,19 @@
+{
+	x: 0.5d,
+	y: 4.5d,
+	dependencies: [
+		"bd4c2e25"
+	],
+	tasks: [{
+		uid: "f79aeb60",
+		type: "item",
+		items: [{
+			id: "techguns:steam_boots",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

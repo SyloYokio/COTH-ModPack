@@ -1,0 +1,1 @@
+mods.thermalexpansion.InductionSmelter.addRecipe(<additionalitems:stainlessstell>, <additionalitems:stainlessdust>, <mekanism:otherdust:4>, 20000, <thermalfoundation:material:865>, 75);

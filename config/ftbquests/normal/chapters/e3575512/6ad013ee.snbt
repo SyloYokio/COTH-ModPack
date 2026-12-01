@@ -1,0 +1,20 @@
+{
+	x: -2.0d,
+	y: 7.0d,
+	description: "&aА теперь на марс, здесь даже жить неплохо&a",
+	text: [
+		"Иследуйте марс чтобы сделать 3 уровень ракеты, а ну и чтобы сделать термоядерный реактор конечно же"
+	],
+	dependencies: [
+		"36acf2f1"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "5ef6f760",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:rocket_t2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

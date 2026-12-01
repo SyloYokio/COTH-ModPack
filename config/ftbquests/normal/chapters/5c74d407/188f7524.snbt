@@ -1,0 +1,19 @@
+{
+	x: -5.0d,
+	y: -1.5d,
+	shape: "pentagon",
+	dependencies: [
+		"ed9713be"
+	],
+	tasks: [{
+		uid: "abb0f648",
+		type: "item",
+		items: [{
+			id: "ic2:nano_leggings",
+			Damage: 26s,
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

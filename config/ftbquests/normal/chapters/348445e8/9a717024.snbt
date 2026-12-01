@@ -1,0 +1,18 @@
+{
+	x: -1.5d,
+	y: 0.0d,
+	text: [
+		"С помощью него вы будете делать отпечатки, а потом и процессоры"
+	],
+	dependencies: [
+		"ec23e68a",
+		"2fe5639e"
+	],
+	tasks: [{
+		uid: "89faf936",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:inscriber"
+		}]
+	}]
+}

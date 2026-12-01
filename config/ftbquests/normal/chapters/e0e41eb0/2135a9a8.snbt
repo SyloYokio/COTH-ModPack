@@ -1,0 +1,19 @@
+{
+	x: 3.0d,
+	y: 6.0d,
+	description: "КРПД",
+	text: [
+		"Механизм дающий возможность получить новый источник энергии  - §dЭтилен§d"
+	],
+	dependencies: [
+		"15af69c9"
+	],
+	tasks: [{
+		uid: "50ff1345",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 10"
+		}],
+		ignore_nbt: 1b
+	}]
+}

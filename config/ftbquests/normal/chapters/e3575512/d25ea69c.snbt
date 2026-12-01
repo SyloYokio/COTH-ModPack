@@ -1,0 +1,21 @@
+{
+	title: "Ракетное топливо",
+	x: 2.0d,
+	y: 5.5d,
+	description: "Ни в коем случае не пить это",
+	text: [
+		""
+	],
+	dependencies: [
+		"df9526b0"
+	],
+	tasks: [{
+		uid: "1d4b0d2a",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:fuel_canister_partial 1 1"
+		}],
+		count: 2L,
+		ignore_nbt: 1b
+	}]
+}

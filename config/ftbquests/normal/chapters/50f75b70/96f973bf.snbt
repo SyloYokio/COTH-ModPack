@@ -1,0 +1,24 @@
+{
+	x: -3.5d,
+	y: 3.0d,
+	shape: "square",
+	text: [
+		"Набор, который позволит улучшать механизмы, а после, сувать в них расширения"
+	],
+	dependencies: [
+		"a9e029e2"
+	],
+	tasks: [{
+		uid: "dabc1362",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "1c7c9464",
+		type: "item",
+		item: "thermalfoundation:upgrade",
+		count: 2
+	}]
+}

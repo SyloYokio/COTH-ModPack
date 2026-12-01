@@ -1,0 +1,20 @@
+{
+	x: 3.0d,
+	y: 11.5d,
+	shape: "octagon",
+	dependencies: [
+		"ad95242a"
+	],
+	tasks: [{
+		uid: "b324ca8e",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_banoadapted",
+		entity: "srparasites:ada_bolster",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "e7da06d0",
+		type: "xp_levels",
+		xp_levels: 16
+	}]
+}

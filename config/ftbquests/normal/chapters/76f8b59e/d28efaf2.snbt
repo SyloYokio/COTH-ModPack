@@ -1,0 +1,21 @@
+{
+	icon: "srparasites:itemmobspawner_dodsii",
+	x: -4.0d,
+	y: 4.5d,
+	shape: "pentagon",
+	dependencies: [
+		"ffe8ab76"
+	],
+	tasks: [{
+		uid: "b16bf95f",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_dodsii",
+		entity: "srparasites:dispatcher_sii",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "ae3086e9",
+		type: "xp_levels",
+		xp_levels: 4
+	}]
+}

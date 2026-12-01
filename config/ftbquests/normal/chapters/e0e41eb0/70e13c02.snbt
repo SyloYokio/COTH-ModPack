@@ -1,0 +1,16 @@
+{
+	x: 4.5d,
+	y: 6.0d,
+	dependencies: [
+		"15af69c9",
+		"56e0889a"
+	],
+	tasks: [{
+		uid: "57cddfac",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 4"
+		}],
+		ignore_nbt: 1b
+	}]
+}

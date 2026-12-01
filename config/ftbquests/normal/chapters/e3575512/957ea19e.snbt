@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	description: "Ракетный сплав",
+	text: [
+		""
+	],
+	dependencies: [
+		"4512dc8e",
+		"1d292eb8",
+		"c4fd9a43"
+	],
+	tasks: [{
+		uid: "92f266e4",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:heavy_plating"
+		}]
+	}]
+}

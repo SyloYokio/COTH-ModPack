@@ -1,0 +1,15 @@
+{
+	x: 3.0d,
+	y: 1.0d,
+	dependencies: [
+		"d63a6794",
+		"1a913563"
+	],
+	tasks: [{
+		uid: "30a44ef1",
+		type: "item",
+		items: [{
+			item: "mekanism:controlcircuit 1 1"
+		}]
+	}]
+}

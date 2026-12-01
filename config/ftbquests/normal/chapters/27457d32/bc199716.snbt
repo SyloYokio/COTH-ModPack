@@ -1,0 +1,25 @@
+{
+	x: -10.0d,
+	y: 4.5d,
+	description: "DOOM?",
+	text: [
+		"Биг Факинг Ган"
+	],
+	dependencies: [
+		"a34eac75"
+	],
+	tasks: [{
+		uid: "d5687bb5",
+		type: "item",
+		items: [{
+			id: "techguns:tfg",
+			tag: {
+				ammo: 20s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,14 @@
+{
+	x: -1.5d,
+	y: -8.0d,
+	dependencies: [
+		"d93a9325"
+	],
+	tasks: [{
+		uid: "d9b03d77",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 3"
+		}]
+	}]
+}

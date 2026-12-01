@@ -1,0 +1,47 @@
+{
+	icon: "techguns:multiblockmachine 1 5",
+	x: -7.0d,
+	y: 3.0d,
+	description: "Что? Химия? Но как?",
+	text: [
+		"Как собрать мультиблок вид сверху:",
+		"1 слой контроллер и блок РК",
+		"б б б ",
+		"б б б ",
+		"б к б ",
+		"2 и 3 слой стекло РК",
+		"с с с ",
+		"с с с ",
+		"с с с",
+		"4 слой блок РК",
+		"б б б ",
+		"б б б",
+		"б б б"
+	],
+	dependencies: [
+		"a34113c7"
+	],
+	tasks: [{
+		uid: "19c7f349",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine 1 5"
+		}]
+	},
+	{
+		uid: "0ec039f6",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine 1 4"
+		}],
+		count: 18L
+	},
+	{
+		uid: "a0ee7524",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine 1 3"
+		}],
+		count: 17L
+	}]
+}

@@ -1,0 +1,52 @@
+{
+	title: "Улучшения",
+	x: -2.0d,
+	y: 0.0d,
+	text: [
+		"Улучшение \"скорость\" ускоряет механизм",
+		"Улучшение \"энергия\" увеличивает вместимость энергии в механизме",
+		"Улучшение \"газ\" увеличивает эффективность газоиспользующих механизмов",
+		"Улучшение \"фильтр\" позволит добывать тяжёлую воду в помпе",
+		"Улучшение \"шум\" уменьшает звук механизма до ее полной тишины"
+	],
+	dependencies: [
+		"1a913563"
+	],
+	tasks: [{
+		uid: "6ce0eca4",
+		type: "item",
+		items: [{
+			item: "mekanism:speedupgrade"
+		}]
+	},
+	{
+		uid: "e8f7c7dc",
+		type: "item",
+		items: [{
+			item: "mekanism:gasupgrade"
+		}]
+	},
+	{
+		uid: "604b729c",
+		type: "item",
+		items: [{
+			item: "mekanism:energyupgrade"
+		}]
+	},
+	{
+		uid: "399986ef",
+		type: "item",
+		items: [{
+			item: "mekanism:filterupgrade"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ef9a9661",
+		type: "item",
+		items: [{
+			item: "mekanism:mufflingupgrade"
+		}]
+	}]
+}

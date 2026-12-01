@@ -1,0 +1,51 @@
+{
+	x: -5.5d,
+	y: -2.0d,
+	text: [
+		"Этот тигель плавит некоторые предметы, в жидкость",
+		"(В случае если вы не добыли достаточное кол-во эндер жемчугов, вы можете сделать их из резонирующего клатрата и  пыли криотеума)"
+	],
+	dependencies: [
+		"ee63969d"
+	],
+	tasks: [{
+		uid: "1d1af23a",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 6s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "23448ec7",
+		type: "item",
+		item: "thermalfoundation:material 1 893",
+		count: 16
+	},
+	{
+		uid: "c03fe333",
+		type: "item",
+		item: "thermalfoundation:material 1 894",
+		count: 16
+	},
+	{
+		uid: "56d27713",
+		type: "item",
+		item: "thermalfoundation:material 1 895",
+		count: 16
+	}]
+}

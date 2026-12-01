@@ -1,0 +1,21 @@
+{
+	x: -3.5d,
+	y: -3.0d,
+	shape: "square",
+	dependencies: [
+		"71024616",
+		"a8912212"
+	],
+	tasks: [{
+		uid: "ff5eec81",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "a214482c",
+		type: "item",
+		item: "thermalfoundation:upgrade 1 3"
+	}]
+}

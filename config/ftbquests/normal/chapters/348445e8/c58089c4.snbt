@@ -1,0 +1,15 @@
+{
+	x: 1.0d,
+	y: 0.5d,
+	shape: "diamond",
+	dependencies: [
+		"9a717024"
+	],
+	tasks: [{
+		uid: "bac3a657",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 20"
+		}]
+	}]
+}

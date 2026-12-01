@@ -1,0 +1,19 @@
+{
+	x: 2.0d,
+	y: 0.0d,
+	description: "Назовем это эрой пластика!",
+	text: [
+		"А вот и еще один компонент. Он имеет большое применение в последующих крафтах"
+	],
+	dependencies: [
+		"92ec4bd2"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "431a307e",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 55"
+		}]
+	}]
+}

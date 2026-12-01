@@ -1,0 +1,15 @@
+{
+	x: -7.0d,
+	y: 1.5d,
+	dependencies: [
+		"963d7941"
+	],
+	tasks: [{
+		uid: "968b8984",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 104"
+		}],
+		ignore_nbt: 1b
+	}]
+}

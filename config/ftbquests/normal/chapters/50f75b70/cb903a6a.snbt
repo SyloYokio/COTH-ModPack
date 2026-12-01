@@ -1,0 +1,19 @@
+{
+	x: 2.5d,
+	y: -1.0d,
+	shape: "square",
+	description: "Все такое.. Зыбучее!",
+	text: [
+		"Улучшение позволяющее делат песок и т.п."
+	],
+	dependencies: [
+		"2d767c8e"
+	],
+	tasks: [{
+		uid: "2a49e7bd",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 497"
+		}]
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	icon: "techguns:multiblockmachine 1 2",
+	x: -4.0d,
+	y: 4.5d,
+	description: "Фабрика запущена!",
+	text: [
+		"На ней появится возможность сделать более сильную броню, и компоненты в целом."
+	],
+	dependencies: [
+		"a34113c7"
+	],
+	tasks: [{
+		uid: "ea5dcc9d",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine 1 2"
+		}]
+	},
+	{
+		uid: "ba345f0e",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine"
+		}],
+		count: 3L
+	},
+	{
+		uid: "b10b8386",
+		type: "item",
+		items: [{
+			item: "techguns:multiblockmachine 1 1"
+		}],
+		count: 4L
+	}]
+}

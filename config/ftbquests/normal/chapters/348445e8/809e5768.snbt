@@ -1,0 +1,14 @@
+{
+	x: 4.5d,
+	y: -2.5d,
+	dependencies: [
+		"e9d5ea3e"
+	],
+	tasks: [{
+		uid: "c1e88670",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:crafting_storage_4k"
+		}]
+	}]
+}

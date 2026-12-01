@@ -1,0 +1,26 @@
+{
+	x: -5.5d,
+	y: 6.0d,
+	description: "Разрушьте звуковой барьер",
+	text: [
+		"Хорошо подойдет для убийства паразитов с большим хитбоксом типа подстрекателя, так как урон с ",
+		"этого оружия пробивающий, но чем дальше летит снаряд, тем меньше становится урон. "
+	],
+	dependencies: [
+		"f2d4a68a"
+	],
+	tasks: [{
+		uid: "70a7ddb5",
+		type: "item",
+		items: [{
+			id: "techguns:sonicshotgun",
+			tag: {
+				ammo: 8s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

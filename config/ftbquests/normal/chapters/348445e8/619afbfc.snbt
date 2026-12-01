@@ -1,0 +1,15 @@
+{
+	x: -2.0d,
+	y: 4.0d,
+	dependencies: [
+		"d33ea588"
+	],
+	tasks: [{
+		uid: "94a4822b",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 10"
+		}],
+		count: 16L
+	}]
+}

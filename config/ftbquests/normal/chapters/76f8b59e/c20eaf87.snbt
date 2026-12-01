@@ -1,0 +1,21 @@
+{
+	icon: "srparasites:itemmobspawner_infenderman",
+	x: 0.0d,
+	y: 6.5d,
+	shape: "diamond",
+	dependencies: [
+		"620ac8ae"
+	],
+	tasks: [{
+		uid: "6b21f763",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_infenderman",
+		entity: "srparasites:sim_enderman",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "6ded3e61",
+		type: "xp_levels",
+		xp_levels: 2
+	}]
+}

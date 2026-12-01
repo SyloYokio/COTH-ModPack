@@ -1,0 +1,20 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	shape: "gear",
+	description: "Вперед, в космос!",
+	text: [
+		"В этом громоздком верстаке делается ракета, но есть и компактная версия"
+	],
+	dependencies: [
+		"7ad3b104"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "f2055f7a",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:rocket_workbench"
+		}]
+	}]
+}

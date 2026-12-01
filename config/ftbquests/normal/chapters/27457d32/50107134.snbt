@@ -1,0 +1,26 @@
+{
+	x: -2.5d,
+	y: 6.0d,
+	description: "Пошел разряд",
+	text: [
+		"Стреляя в большую толпу, электрический заряд будет перескакивать с одного моба на другого нанося уменьшенный урон.",
+		"Кол-во отскоков зависит от хп мобов"
+	],
+	dependencies: [
+		"f2d4a68a"
+	],
+	tasks: [{
+		uid: "389582f7",
+		type: "item",
+		items: [{
+			id: "techguns:teslagun",
+			tag: {
+				ammo: 25s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

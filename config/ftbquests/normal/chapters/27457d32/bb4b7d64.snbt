@@ -1,0 +1,19 @@
+{
+	x: -5.5d,
+	y: 7.5d,
+	dependencies: [
+		"a44d2d49"
+	],
+	tasks: [{
+		uid: "d0a4f88a",
+		type: "item",
+		items: [{
+			id: "techguns:t3_power_helmet",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

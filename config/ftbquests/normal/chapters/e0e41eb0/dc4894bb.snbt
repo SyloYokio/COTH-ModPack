@@ -1,0 +1,36 @@
+{
+	title: "Тепловой испаритель",
+	icon: "mekanism:basicblock 1 14",
+	x: 7.5d,
+	y: 4.0d,
+	description: "Теплооо..",
+	text: [
+		"Преобразует жидкости с помощью тепла"
+	],
+	dependencies: [
+		"56e0889a"
+	],
+	tasks: [{
+		uid: "19dabd81",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 14"
+		}]
+	},
+	{
+		uid: "ae1f0d7c",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock2"
+		}],
+		count: 37L
+	},
+	{
+		uid: "24293144",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 15"
+		}],
+		count: 2L
+	}]
+}

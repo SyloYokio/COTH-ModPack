@@ -1,0 +1,22 @@
+{
+	title: "Технологические моды!",
+	icon: "mekanism:electrolyticcore",
+	x: 1.0d,
+	y: -1.5d,
+	text: [
+		"Развивайте технологии, чтобы выжить среди кровожадных паразитов"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "c78a7240",
+		type: "checkmark",
+		title: "Вперёд к развитию!"
+	}],
+	rewards: [{
+		uid: "f4a072b1",
+		type: "item",
+		item: "thermalfoundation:tool.hammer_iron"
+	}]
+}

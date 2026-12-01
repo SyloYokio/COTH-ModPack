@@ -1,0 +1,25 @@
+{
+	x: 5.0d,
+	y: -3.0d,
+	description: "Огонь защищает от любой нечисти",
+	text: [
+		"Паразиты получают больше урона от огня, поэтому вам не помешает сделать огнемёт"
+	],
+	dependencies: [
+		"b074f371"
+	],
+	tasks: [{
+		uid: "99f29a3e",
+		type: "item",
+		items: [{
+			id: "techguns:flamethrower",
+			tag: {
+				ammo: 100s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

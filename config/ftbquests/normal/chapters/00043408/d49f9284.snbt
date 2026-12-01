@@ -1,0 +1,22 @@
+{
+	title: "Techguns",
+	x: 2.0d,
+	y: 0.0d,
+	text: [
+		"Мод который будет вам помогать в противостоянии паразитам"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "645c198a",
+		type: "checkmark",
+		title: "Надеюсь защитит",
+		icon: "techguns:itemshared 1 1"
+	}],
+	rewards: [{
+		uid: "5e954aef",
+		type: "item",
+		item: "extrautils2:fireaxe"
+	}]
+}

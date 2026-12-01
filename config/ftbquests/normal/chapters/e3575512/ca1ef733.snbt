@@ -1,0 +1,14 @@
+{
+	x: -2.0d,
+	y: 9.5d,
+	dependencies: [
+		"ccb64deb"
+	],
+	tasks: [{
+		uid: "2893a9d5",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:item_basic_mars 1 5"
+		}]
+	}]
+}

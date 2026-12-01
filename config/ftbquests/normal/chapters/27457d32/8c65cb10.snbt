@@ -1,0 +1,19 @@
+{
+	x: -4.5d,
+	y: 7.5d,
+	dependencies: [
+		"a44d2d49"
+	],
+	tasks: [{
+		uid: "a93a9fdf",
+		type: "item",
+		items: [{
+			id: "techguns:t3_power_chestplate",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

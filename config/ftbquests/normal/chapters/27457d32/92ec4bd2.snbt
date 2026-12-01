@@ -1,0 +1,30 @@
+{
+	icon: "techguns:basicmachine 1 2",
+	x: 0.5d,
+	y: 0.0d,
+	description: "Во все тяжкие",
+	text: [
+		"Данный механизм желательно автоматизировать (можете использовать предметные трубы из Thermal dynamic, а чтобы они ",
+		"извлекали предметы, нужно поставить в него сервомеханизм и включить режим игнорирования красного камня).",
+		"Так как пластика в будущем потребуется большое количество.",
+		"Позаботьтесь о кол-ве нефти "
+	],
+	dependencies: [
+		"325da0e0"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "b6fc5a6f",
+		type: "item",
+		items: [{
+			item: "techguns:basicmachine 1 2"
+		}]
+	},
+	{
+		uid: "34d4fac8",
+		type: "item",
+		items: [{
+			item: "thermaldynamics:duct_32"
+		}]
+	}]
+}

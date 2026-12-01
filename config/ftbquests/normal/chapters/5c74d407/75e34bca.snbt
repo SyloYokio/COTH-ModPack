@@ -1,0 +1,18 @@
+{
+	x: -2.5d,
+	y: -1.5d,
+	text: [
+		"Ускоряет механизм, увеличивая потребление энергии"
+	],
+	dependencies: [
+		"ee6efe0f"
+	],
+	tasks: [{
+		uid: "740fa497",
+		type: "item",
+		items: [{
+			item: "ic2:upgrade"
+		}],
+		count: 2L
+	}]
+}

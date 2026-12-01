@@ -1,0 +1,29 @@
+{
+	title: "Harvest Craft",
+	x: -2.0d,
+	y: 0.0d,
+	text: [
+		"Мод, уменьшающий востановление голода у ванильной еды, но добавляющий свою сытную и аппетитную еду"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "90528579",
+		type: "checkmark",
+		title: "Еда это хорошо",
+		icon: "minecraft:cooked_porkchop"
+	}],
+	rewards: [{
+		uid: "3c21f110",
+		type: "item",
+		item: "harvestcraft:baconcheeseburgeritem",
+		count: 8
+	},
+	{
+		uid: "ccb63f86",
+		type: "item",
+		item: "harvestcraft:garlicbreaditem",
+		count: 16
+	}]
+}

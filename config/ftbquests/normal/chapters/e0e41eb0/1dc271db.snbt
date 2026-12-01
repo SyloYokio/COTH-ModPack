@@ -1,0 +1,29 @@
+{
+	x: -2.0d,
+	y: 7.5d,
+	description: "Звезда в заточении",
+	text: [
+		"Реакционную камеру необходимо заправить Д-Т топливом и положить в реактор для активации"
+	],
+	dependencies: [
+		"ea746236",
+		"044c2d66"
+	],
+	tasks: [{
+		uid: "561e7d1a",
+		type: "item",
+		items: [{
+			id: "mekanismgenerators:hohlraum",
+			tag: {
+				mekData: {
+					stored: {
+						amount: 10,
+						gasName: "fusionfuel"
+					}
+				}
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: 3.0d,
+	shape: "circle",
+	tasks: [{
+		uid: "d8746a8b",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_lodo",
+		entity: "srparasites:buglin",
+		value: 10L
+	}],
+	rewards: [{
+		uid: "ce894fab",
+		type: "xp_levels",
+		xp_levels: 1
+	}]
+}

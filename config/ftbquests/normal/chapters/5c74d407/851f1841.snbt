@@ -1,0 +1,15 @@
+{
+	x: -9.5d,
+	y: -8.0d,
+	dependencies: [
+		"ec172fa7"
+	],
+	tasks: [{
+		uid: "bc706970",
+		type: "item",
+		items: [{
+			item: "minecraft:nether_star"
+		}],
+		count: 4L
+	}]
+}

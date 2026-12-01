@@ -1,0 +1,18 @@
+{
+	x: -4.0d,
+	y: 0.5d,
+	description: "Вкусные вафли",
+	text: [
+		""
+	],
+	dependencies: [
+		"3dfc0939"
+	],
+	tasks: [{
+		uid: "277330fe",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:basic_item 1 13"
+		}]
+	}]
+}

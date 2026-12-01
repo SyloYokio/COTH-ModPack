@@ -1,0 +1,19 @@
+{
+	x: -1.5d,
+	y: -7.5d,
+	shape: "square",
+	text: [
+		"Ускоряет твой механизм, увеличивая потребление энергии"
+	],
+	dependencies: [
+		"2195244b"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "8237c0d6",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 128"
+		}]
+	}]
+}

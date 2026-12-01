@@ -1,0 +1,15 @@
+{
+	x: -4.0d,
+	y: 1.5d,
+	description: "Закалённые шестерёнки",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "e846c668",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 58"
+		}]
+	}]
+}

@@ -1,0 +1,15 @@
+{
+	x: -3.5d,
+	y: -9.5d,
+	dependencies: [
+		"76276f03",
+		"e240db1e"
+	],
+	tasks: [{
+		uid: "2141df21",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:machines 1 2"
+		}]
+	}]
+}

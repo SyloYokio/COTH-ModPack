@@ -1,0 +1,18 @@
+{
+	x: 1.0d,
+	y: 4.0d,
+	description: "Колонизируй Марс! Ну или Луну...",
+	text: [
+		""
+	],
+	dependencies: [
+		"b225d54e"
+	],
+	tasks: [{
+		uid: "532ba871",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:distributor"
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	x: -9.5d,
+	y: -5.0d,
+	description: "Преобразовния на молекулярном уровне",
+	text: [
+		"Превращает какой-либо объект в другой, используя большое количество энергии"
+	],
+	dependencies: [
+		"dc6e3751"
+	],
+	tasks: [{
+		uid: "6d209abc",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:machines"
+		}]
+	}]
+}

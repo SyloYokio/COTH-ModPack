@@ -1,0 +1,18 @@
+{
+	x: 1.0d,
+	y: -4.0d,
+	shape: "square",
+	text: [
+		"Это улучшение нужно для более эффективной обработки нефти "
+	],
+	dependencies: [
+		"6109d102"
+	],
+	tasks: [{
+		uid: "a1d7718a",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 368"
+		}]
+	}]
+}

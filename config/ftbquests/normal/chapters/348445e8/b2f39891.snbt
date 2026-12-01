@@ -1,0 +1,17 @@
+{
+	x: 6.0d,
+	y: 6.0d,
+	text: [
+		"Что за шаблоны?"
+	],
+	dependencies: [
+		"aa419422"
+	],
+	tasks: [{
+		uid: "21d7b856",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 340"
+		}]
+	}]
+}

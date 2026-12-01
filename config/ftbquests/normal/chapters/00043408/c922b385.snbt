@@ -1,0 +1,23 @@
+{
+	title: "Gokistats",
+	x: -1.0d,
+	y: 1.5d,
+	text: [
+		"С этим модом за опыт вы можете прокачивать ваше хп, скорость копания, защиту к урону и многое другое. По дефолту это кнопка Y, но ",
+		"с таким кол-вом модов кнопка занята)"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "a13e2972",
+		type: "checkmark",
+		title: "3 строки сердец",
+		icon: "thermalexpansion:augment 1 129"
+	}],
+	rewards: [{
+		uid: "295af5b0",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

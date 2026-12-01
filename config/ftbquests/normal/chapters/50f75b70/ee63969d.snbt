@@ -1,0 +1,35 @@
+{
+	x: -1.0d,
+	y: -2.0d,
+	shape: "diamond",
+	description: "Это сюда, это туда..",
+	text: [
+		"Нужен для автоматизации эндериума, синала и ламиума"
+	],
+	dependencies: [
+		"2dcbcfe3"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "b04e2bd8",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 8s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}]
+}

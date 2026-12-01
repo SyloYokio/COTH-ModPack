@@ -1,0 +1,20 @@
+{
+	x: -2.0d,
+	y: 9.5d,
+	shape: "hexagon",
+	dependencies: [
+		"d109079c"
+	],
+	tasks: [{
+		uid: "a3ab8386",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_ranrac",
+		entity: "srparasites:pri_arachnida",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "793286c7",
+		type: "xp_levels",
+		xp_levels: 4
+	}]
+}

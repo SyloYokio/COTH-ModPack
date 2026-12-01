@@ -1,0 +1,19 @@
+{
+	x: 5.5d,
+	y: -2.5d,
+	shape: "diamond",
+	description: "Транспортировка воды!",
+	text: [
+		"Очевидно перемещает жидкости"
+	],
+	dependencies: [
+		"a6551b19"
+	],
+	tasks: [{
+		uid: "94a8602d",
+		type: "item",
+		items: [{
+			item: "thermaldynamics:duct_16"
+		}]
+	}]
+}

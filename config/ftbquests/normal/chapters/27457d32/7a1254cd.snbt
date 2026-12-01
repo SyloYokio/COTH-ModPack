@@ -1,0 +1,19 @@
+{
+	x: 2.0d,
+	y: 1.5d,
+	description: "Где выгоднее получать?",
+	text: [
+		"Есть альтернатива резины из ic2"
+	],
+	dependencies: [
+		"92ec4bd2"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "1af8f930",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 56"
+		}]
+	}]
+}

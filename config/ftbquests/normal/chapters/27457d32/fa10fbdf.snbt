@@ -1,0 +1,19 @@
+{
+	x: -2.5d,
+	y: 4.5d,
+	dependencies: [
+		"bd4c2e25"
+	],
+	tasks: [{
+		uid: "95d7d97a",
+		type: "item",
+		items: [{
+			id: "techguns:steam_helmet",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

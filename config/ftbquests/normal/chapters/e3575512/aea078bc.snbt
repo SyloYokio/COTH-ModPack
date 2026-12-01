@@ -1,0 +1,52 @@
+{
+	title: "Оборудование для космоса",
+	icon: "galacticraftcore:oxygen_gear",
+	x: 3.0d,
+	y: 4.0d,
+	description: "Это очень важно",
+	text: [
+		"Не забудьте сделать это.Частотный модуль не прям обязательно, но без него вы ничего не услышите на луне."
+	],
+	dependencies: [
+		"b225d54e"
+	],
+	tasks: [{
+		uid: "a7a89e60",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_mask"
+		}]
+	},
+	{
+		uid: "999cc2ca",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_tank_heavy_full"
+		}],
+		count: 2L,
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "828d24d4",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:oxygen_gear"
+		}]
+	},
+	{
+		uid: "795ca206",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:basic_item 1 19"
+		}]
+	},
+	{
+		uid: "f19bf4d4",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:parachute"
+		}],
+		ignore_nbt: 1b
+	}]
+}

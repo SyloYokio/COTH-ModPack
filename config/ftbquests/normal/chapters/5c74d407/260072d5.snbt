@@ -1,0 +1,27 @@
+{
+	title: "Инструменты",
+	x: -1.5d,
+	y: -5.0d,
+	description: "Мастер на все руки",
+	text: [
+		"Нужны для крафта пластин, оболочнек и проводов"
+	],
+	tasks: [{
+		uid: "2ad095c2",
+		type: "item",
+		items: [{
+			item: "ic2:cutter"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "df3e2d02",
+		type: "item",
+		items: [{
+			item: "ic2:forge_hammer"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

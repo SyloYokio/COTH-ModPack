@@ -1,0 +1,41 @@
+{
+	x: -1.0d,
+	y: 0.0d,
+	shape: "diamond",
+	description: "Сжимаем, сжимаем...",
+	text: [
+		"§eКомпактор§f - механизм который делает пластины, а если положить улучшение \"механический штамп\" то вы сможете делать шестерёнки",
+		"недоступные в ручном крафте"
+	],
+	dependencies: [
+		"2dcbcfe3"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "638622a5",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 5s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "d1d2d9dd",
+		type: "item",
+		item: "thermalfoundation:material 1 24"
+	}]
+}

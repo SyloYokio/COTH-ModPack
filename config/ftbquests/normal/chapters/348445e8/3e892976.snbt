@@ -1,0 +1,58 @@
+{
+	title: "Массивный сборщик",
+	icon: "threng:big_assembler 1 2",
+	x: 8.5d,
+	y: 1.5d,
+	shape: "gear",
+	text: [
+		"Сборщика 5х5 будет хватать для всех нужд"
+	],
+	dependencies: [
+		"96baa561"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "ed018b11",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler"
+		}],
+		count: 44L
+	},
+	{
+		uid: "0b03c644",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler 1 1"
+		}],
+		count: 53L
+	},
+	{
+		uid: "3f5d3577",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler 1 2"
+		}]
+	},
+	{
+		uid: "75dec76f",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler 1 3"
+		}],
+		count: 18L
+	},
+	{
+		uid: "804bc62e",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler 1 4"
+		}],
+		count: 9L
+	}],
+	rewards: [{
+		uid: "c8955d0c",
+		type: "xp_levels",
+		xp_levels: 25
+	}]
+}

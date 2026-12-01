@@ -1,0 +1,20 @@
+{
+	x: -4.0d,
+	y: 7.5d,
+	shape: "octagon",
+	dependencies: [
+		"6d6f0463"
+	],
+	tasks: [{
+		uid: "f695818a",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_dodsiv",
+		entity: "srparasites:dispatcher_siv",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "3643396a",
+		type: "xp_levels",
+		xp_levels: 32
+	}]
+}

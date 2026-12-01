@@ -1,0 +1,46 @@
+{
+	icon: {
+		id: "thermalexpansion:dynamo",
+		Damage: 2s,
+		tag: {
+			Facing: 1b,
+			RSControl: 0b,
+			Energy: 0,
+			Level: 0b
+		}
+	},
+	x: 0.0d,
+	y: -6.0d,
+	shape: "rsquare",
+	description: "Первая энергия",
+	text: [
+		"Один из первых неплохих генераторов в начале, для его работы нужна вода и топливо. Какое топливо он использует посмотрите в джее.",
+		"Я рекомендую использовать нефть, а потом с помощью дистилятора очищать его для более эффективного использования. ",
+		"Также вы можете поставить улучшения для генератора, которые увеличат выход энергии."
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "3b2baa8f",
+		type: "item",
+		icon: {
+			id: "thermalexpansion:dynamo",
+			Damage: 2s,
+			tag: {
+				Facing: 1b,
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		},
+		items: [{
+			id: "thermalexpansion:dynamo",
+			Damage: 2s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				Facing: 1b
+			}
+		}]
+	}]
+}

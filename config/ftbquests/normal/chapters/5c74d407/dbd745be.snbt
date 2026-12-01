@@ -1,0 +1,19 @@
+{
+	x: -6.0d,
+	y: -0.5d,
+	shape: "hexagon",
+	dependencies: [
+		"aa639d8d"
+	],
+	tasks: [{
+		uid: "ae40d2a3",
+		type: "item",
+		items: [{
+			id: "gravisuite:advancednanochestplate",
+			Damage: 26s,
+			tag: {}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

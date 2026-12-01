@@ -1,0 +1,43 @@
+{
+	title: "Теплоустойчивый костюм",
+	x: -1.0d,
+	y: 8.5d,
+	text: [
+		"На венере очень горячо, без теплоустойчивого костюма не обойтись"
+	],
+	dependencies: [
+		"6ad013ee"
+	],
+	tasks: [{
+		uid: "f83c484e",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:thermal_padding_t2"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "feb30bf2",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:thermal_padding_t2 1 1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3b3ec06b",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:thermal_padding_t2 1 2"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fd8fc1f3",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:thermal_padding_t2 1 3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

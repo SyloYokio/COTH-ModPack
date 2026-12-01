@@ -1,0 +1,14 @@
+{
+	x: 7.5d,
+	y: -2.5d,
+	dependencies: [
+		"c73c7a0b"
+	],
+	tasks: [{
+		uid: "274c0ab2",
+		type: "item",
+		items: [{
+			item: "aeadditions:storage.component 1 8"
+		}]
+	}]
+}

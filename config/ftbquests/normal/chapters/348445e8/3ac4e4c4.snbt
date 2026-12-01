@@ -1,0 +1,16 @@
+{
+	x: -1.0d,
+	y: 4.0d,
+	dependencies: [
+		"025f5e51"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "33370e39",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 12"
+		}],
+		count: 32L
+	}]
+}

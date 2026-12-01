@@ -1,0 +1,53 @@
+{
+	title: "Термоядерный реактор",
+	icon: "mekanismgenerators:reactor",
+	x: -2.0d,
+	y: 9.0d,
+	description: "Звезда в твоих руках",
+	text: [
+		"Этот реактор вырабатывает невероятное количество энергии за довольно дешевое топливо - дейтерий и тритий.",
+		"Для активации необходимо сделать реакционную камеру и заправить его Д-Т топливом и зарядить усилитель лазера минимум на 3,7GJ",
+		"или же 1,5GRF или же 375 mEU.",
+		"Как накопите достаточное кол-во энергии выстрелите лазером в лазерный фокус реактора "
+	],
+	dependencies: [
+		"1dc271db",
+		"ea746236",
+		"044c2d66"
+	],
+	tasks: [{
+		uid: "98e660ed",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 1"
+		}],
+		count: 61L
+	},
+	{
+		uid: "3c8fc8c7",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor"
+		}]
+	},
+	{
+		uid: "06cf8ef8",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 2"
+		}],
+		count: 3L
+	},
+	{
+		uid: "308aa9c3",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactorglass 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "6269a76a",
+		type: "xp_levels",
+		xp_levels: 50
+	}]
+}

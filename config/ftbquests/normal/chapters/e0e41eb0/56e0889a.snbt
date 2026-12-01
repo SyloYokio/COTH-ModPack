@@ -1,0 +1,18 @@
+{
+	x: 4.5d,
+	y: 4.0d,
+	text: [
+		"Качает воду"
+	],
+	dependencies: [
+		"15af69c9"
+	],
+	tasks: [{
+		uid: "1eaaa5b7",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 12"
+		}],
+		ignore_nbt: 1b
+	}]
+}

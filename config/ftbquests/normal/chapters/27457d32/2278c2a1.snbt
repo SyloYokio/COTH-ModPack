@@ -1,0 +1,20 @@
+{
+	x: -5.5d,
+	y: 1.5d,
+	description: "Я как птица марабу",
+	text: [
+		"Хорошее средство передвижения и безопасности"
+	],
+	dependencies: [
+		"74098756"
+	],
+	tasks: [{
+		uid: "4b392f32",
+		type: "item",
+		items: [{
+			item: "techguns:jetpack"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	x: -10.0d,
+	y: 0.0d,
+	description: "Я сброшу на вас 250тыс. тон тротила..",
+	text: [
+		""
+	],
+	dependencies: [
+		"36dc1548",
+		"55ed69cf"
+	],
+	tasks: [{
+		uid: "9fd764c9",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 117"
+		}]
+	}]
+}

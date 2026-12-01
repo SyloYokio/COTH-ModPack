@@ -1,0 +1,49 @@
+{
+	title: "Базовые компоненты",
+	icon: "additionalitems:basiccircuit",
+	x: -1.0d,
+	y: 0.0d,
+	description: "Че так много!?",
+	text: [
+		"В общем, это те компоненты, которые понадобятся в дальнейших крафтах. Советую запастись моторами и микросхемами.",
+		"Кстати чтобы приступить к следующим достаточно сделать что-то одно из этого."
+	],
+	dependencies: [
+		"71e31119"
+	],
+	tasks: [{
+		uid: "7b554bf4",
+		type: "item",
+		items: [{
+			item: "additionalitems:basicelectricalengine"
+		}]
+	},
+	{
+		uid: "4cccaa57",
+		type: "item",
+		items: [{
+			item: "additionalitems:basicpiston"
+		}]
+	},
+	{
+		uid: "cf79ad88",
+		type: "item",
+		items: [{
+			item: "additionalitems:basicrobotarm"
+		}]
+	},
+	{
+		uid: "42a53630",
+		type: "item",
+		items: [{
+			item: "additionalitems:basiccircuit"
+		}]
+	},
+	{
+		uid: "3cff6ccc",
+		type: "item",
+		items: [{
+			item: "additionalitems:konveyor"
+		}]
+	}]
+}

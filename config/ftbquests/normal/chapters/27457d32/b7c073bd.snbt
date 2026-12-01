@@ -1,0 +1,19 @@
+{
+	x: -2.5d,
+	y: 7.5d,
+	dependencies: [
+		"a44d2d49"
+	],
+	tasks: [{
+		uid: "c5765076",
+		type: "item",
+		items: [{
+			id: "techguns:t3_power_boots",
+			tag: {
+				power: 0
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

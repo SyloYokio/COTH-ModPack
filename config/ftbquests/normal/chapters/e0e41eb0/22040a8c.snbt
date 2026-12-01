@@ -1,0 +1,40 @@
+{
+	title: "Совершенные компоненты",
+	icon: "additionalitems:perfectcircuit",
+	x: -2.0d,
+	y: 4.0d,
+	shape: "gear",
+	description: "Последние.. ну их не так много!",
+	text: [
+		"Лучшие компоненты, широко использующиеся в моде Mekanism"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "fd840fca",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 8"
+		}]
+	},
+	{
+		uid: "1b20d801",
+		type: "item",
+		items: [{
+			item: "additionalitems:perfectcircuit"
+		}]
+	},
+	{
+		uid: "e48728f1",
+		type: "item",
+		items: [{
+			item: "additionalitems:perfectpiston"
+		}]
+	},
+	{
+		uid: "392ebc2b",
+		type: "item",
+		items: [{
+			item: "additionalitems:perfectmotor"
+		}]
+	}]
+}

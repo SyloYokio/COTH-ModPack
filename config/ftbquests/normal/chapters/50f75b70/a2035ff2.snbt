@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: 2.0d,
+	text: [
+		"Литий понадобится для крафта энергетической пыли и переплавки нержавейки"
+	],
+	dependencies: [
+		"c853aded"
+	],
+	tasks: [{
+		uid: "ae99794b",
+		type: "item",
+		items: [{
+			item: "mekanism:otherdust 1 4"
+		}]
+	}]
+}

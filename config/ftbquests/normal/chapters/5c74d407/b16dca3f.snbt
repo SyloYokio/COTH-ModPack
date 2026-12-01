@@ -1,0 +1,48 @@
+{
+	title: "Продвинутые компоненты",
+	icon: "additionalitems:advancedcircuit",
+	x: -1.5d,
+	y: -3.5d,
+	description: "Снова... Но уже круче!",
+	text: [
+		"Продвинутые компоненты откроют вам IC2 и GalactyCraft!"
+	],
+	dependencies: [
+		"260072d5"
+	],
+	tasks: [{
+		uid: "c8779604",
+		type: "item",
+		items: [{
+			item: "additionalitems:advancedmotor"
+		}]
+	},
+	{
+		uid: "fd6faa7f",
+		type: "item",
+		items: [{
+			item: "additionalitems:advancedpiston"
+		}]
+	},
+	{
+		uid: "b551ede3",
+		type: "item",
+		items: [{
+			item: "additionalitems:advancedrobotarm"
+		}]
+	},
+	{
+		uid: "8d4a1fb6",
+		type: "item",
+		items: [{
+			item: "additionalitems:advancedsensor"
+		}]
+	},
+	{
+		uid: "2f7f74a5",
+		type: "item",
+		items: [{
+			item: "additionalitems:advancedcircuit"
+		}]
+	}]
+}

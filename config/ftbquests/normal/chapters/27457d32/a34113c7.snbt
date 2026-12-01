@@ -1,0 +1,18 @@
+{
+	x: -4.0d,
+	y: 3.0d,
+	description: "Крутые шестерёнки",
+	text: [
+		""
+	],
+	dependencies: [
+		"a2760aeb"
+	],
+	tasks: [{
+		uid: "ddc20b67",
+		type: "item",
+		items: [{
+			item: "techguns:itemshared 1 59"
+		}]
+	}]
+}

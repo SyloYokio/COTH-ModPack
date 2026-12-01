@@ -1,0 +1,32 @@
+{
+	x: 4.5d,
+	y: -2.5d,
+	shape: "diamond",
+	description: "Качаем воду, но почему не нефть?",
+	text: [
+		"Водный накопитель не требует энергии для генерирования воды, вам нужно разлить вокруг него воду"
+	],
+	dependencies: [
+		"10eab700"
+	],
+	tasks: [{
+		uid: "f0cc7b07",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:device",
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				SideCache: [B;
+					0b,
+					1b,
+					0b,
+					0b,
+					0b,
+					0b
+				],
+				Facing: 3b
+			}
+		}]
+	}]
+}

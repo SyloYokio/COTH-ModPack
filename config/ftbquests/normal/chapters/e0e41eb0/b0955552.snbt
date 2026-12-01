@@ -1,0 +1,19 @@
+{
+	x: -2.0d,
+	y: 1.0d,
+	text: [
+		"С помощью конфигуратора вы можете настраивать входы и выходы, быстро демонтировать трубы и многое другое"
+	],
+	dependencies: [
+		"1a913563"
+	],
+	tasks: [{
+		uid: "6fb92ac3",
+		type: "item",
+		items: [{
+			item: "mekanism:configurator"
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

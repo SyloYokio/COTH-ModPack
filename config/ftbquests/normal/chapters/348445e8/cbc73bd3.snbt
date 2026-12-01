@@ -1,0 +1,25 @@
+{
+	title: "МЭ шины",
+	x: 6.5d,
+	y: 0.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"9d8c8b50"
+	],
+	tasks: [{
+		uid: "365391fd",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 240"
+		}]
+	},
+	{
+		uid: "600bbc88",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 260"
+		}]
+	}]
+}

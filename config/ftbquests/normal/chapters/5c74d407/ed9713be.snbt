@@ -1,0 +1,20 @@
+{
+	x: -5.5d,
+	y: -3.5d,
+	description: "Это карбон",
+	text: [
+		"Материал для крутой нановолоконной брони "
+	],
+	dependencies: [
+		"2813befe"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "62427b16",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 15"
+		}],
+		count: 16L
+	}]
+}

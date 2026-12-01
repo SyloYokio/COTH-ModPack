@@ -1,0 +1,32 @@
+{
+	icon: "galacticraftcore:rocket_t1",
+	x: 0.0d,
+	y: 7.0d,
+	description: "&bНу что ж, в полёт!&b",
+	text: [
+		"Ура, вы наконец спаслись от паразитов, но развитие не стоит на месте, иследуйте луну чтобы сделать ракету 2 уровня"
+	],
+	dependencies: [
+		"957ea19e",
+		"cf92e2d8",
+		"a2a93213"
+	],
+	dependency_requirement: "one_started",
+	size: 2.0d,
+	tasks: [{
+		uid: "e8c52a9c",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:rocket_t1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e8af0a51",
+		type: "item",
+		items: [{
+			item: "galacticraftcore:landing_pad"
+		}],
+		count: 9L
+	}]
+}

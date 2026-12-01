@@ -1,0 +1,22 @@
+{
+	title: "FluxNetwork's",
+	x: 1.0d,
+	y: 1.5d,
+	text: [
+		"Мод добавляет разъём и точку, которые могут передавать энергию без проводов"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "bfcf0963",
+		type: "checkmark",
+		title: "Энергия по блютузу?",
+		icon: "fluxnetworks:fluxcore"
+	}],
+	rewards: [{
+		uid: "5ab7b41e",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	x: -6.5d,
+	y: -2.0d,
+	dependencies: [
+		"2fa89aa9"
+	],
+	tasks: [{
+		uid: "08abdde9",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 166"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "44aa0425",
+		type: "item",
+		item: "thermalfoundation:material 1 166",
+		random_bonus: 3
+	}]
+}

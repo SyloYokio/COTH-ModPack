@@ -1,0 +1,18 @@
+{
+	x: -1.0d,
+	y: 3.0d,
+	dependencies: [
+		"31b5d303"
+	],
+	tasks: [{
+		uid: "e42536f8",
+		type: "item",
+		items: [{
+			id: "appliedenergistics2:crystal_seed",
+			Damage: 1200s,
+			tag: {
+				progress: 1200
+			}
+		}]
+	}]
+}

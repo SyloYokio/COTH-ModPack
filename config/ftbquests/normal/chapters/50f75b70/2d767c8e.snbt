@@ -1,0 +1,41 @@
+{
+	x: 1.5d,
+	y: -1.0d,
+	shape: "diamond",
+	description: "Ура! Много булыжника",
+	text: [
+		"Так называемый \"генератор булыжника\""
+	],
+	dependencies: [
+		"2dcbcfe3"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "1224a0dc",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 15s,
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "465f8019",
+		type: "item",
+		item: "minecraft:obsidian",
+		count: 4
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	x: 0.0d,
+	y: 0.5d,
+	shape: "diamond",
+	description: "Жеско плавит",
+	text: [
+		"Такая же печь, но на энергии и чуть быстрее. Скорость можно увеличить расширением"
+	],
+	dependencies: [
+		"2dcbcfe3"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "d6157368",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			tag: {
+				Energy: 0,
+				RSControl: 0b,
+				Level: 0b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				Facing: 3b
+			}
+		}]
+	}]
+}

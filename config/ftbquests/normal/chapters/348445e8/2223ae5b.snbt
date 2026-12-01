@@ -1,0 +1,15 @@
+{
+	x: -1.0d,
+	y: -2.0d,
+	shape: "diamond",
+	dependencies: [
+		"9a717024"
+	],
+	tasks: [{
+		uid: "a6f7a3a5",
+		type: "item",
+		items: [{
+			item: "threng:machine"
+		}]
+	}]
+}

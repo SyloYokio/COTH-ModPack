@@ -1,0 +1,20 @@
+{
+	x: 2.5d,
+	y: 4.0d,
+	shape: "gear",
+	text: [
+		"Сердце вашего МЭ"
+	],
+	dependencies: [
+		"3ac4e4c4",
+		"82ce7499"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "6e93864c",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:controller"
+		}]
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "МЭ жидкостные шины",
+	x: 6.5d,
+	y: 2.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"9d8c8b50"
+	],
+	tasks: [{
+		uid: "0fb2cd82",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 261"
+		}]
+	},
+	{
+		uid: "bbdc70e5",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 241"
+		}]
+	}]
+}

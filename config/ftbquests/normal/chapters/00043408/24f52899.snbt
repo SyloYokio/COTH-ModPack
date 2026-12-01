@@ -1,0 +1,22 @@
+{
+	title: "Galacty Craft!",
+	icon: "extrautils2:ingredients 1 5",
+	x: -1.0d,
+	y: -1.5d,
+	text: [
+		"Паразиты полностью колонизировали Землю? Не беда! Вы можете улететь на Марс, или луну, и выживать там"
+	],
+	dependencies: [
+		"9c46ffd4"
+	],
+	tasks: [{
+		uid: "0b0ce1db",
+		type: "checkmark",
+		title: "Летим на луну!"
+	}],
+	rewards: [{
+		uid: "2fc66918",
+		type: "xp_levels",
+		xp_levels: 3
+	}]
+}

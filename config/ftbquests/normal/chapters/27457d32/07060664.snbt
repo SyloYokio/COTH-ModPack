@@ -1,0 +1,25 @@
+{
+	x: 5.0d,
+	y: 0.0d,
+	description: "Баря, баря, БААРЯЯЯЯ!",
+	text: [
+		"Мощная винтовка, с хорошим уроном"
+	],
+	dependencies: [
+		"3eeec166"
+	],
+	tasks: [{
+		uid: "fd811dc0",
+		type: "item",
+		items: [{
+			id: "techguns:as50",
+			tag: {
+				ammo: 10s,
+				camo: 0b,
+				ammovariant: "default"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}]
+}

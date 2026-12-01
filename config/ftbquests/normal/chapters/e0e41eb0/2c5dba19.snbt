@@ -1,0 +1,17 @@
+{
+	x: 3.0d,
+	y: 7.5d,
+	text: [
+		"Нужен для крафта солнечного активатора нейтронов и лучшей брони на сборке"
+	],
+	dependencies: [
+		"2135a9a8"
+	],
+	tasks: [{
+		uid: "b71b47e5",
+		type: "item",
+		items: [{
+			item: "mekanism:polyethene 1 2"
+		}]
+	}]
+}

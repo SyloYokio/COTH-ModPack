@@ -1,0 +1,29 @@
+{
+	x: 0.0d,
+	y: -4.0d,
+	shape: "rsquare",
+	text: [
+		"Лучшее топливо для компрессионного генератора"
+	],
+	dependencies: [
+		"6109d102"
+	],
+	tasks: [{
+		uid: "c2a094a0",
+		type: "item",
+		items: [{
+			id: "forge:bucketfilled",
+			tag: {
+				Amount: 1000,
+				FluidName: "refined_fuel"
+			}
+		}],
+		ignore_damage: true,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "2287a0ff",
+		type: "item",
+		item: "thermalexpansion:augment 1 512"
+	}]
+}

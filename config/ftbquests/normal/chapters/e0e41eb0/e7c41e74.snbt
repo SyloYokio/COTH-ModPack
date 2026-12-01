@@ -1,0 +1,22 @@
+{
+	x: 6.0d,
+	y: 7.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"10a902c1"
+	],
+	tasks: [{
+		uid: "26442063",
+		type: "item",
+		items: [{
+			id: "mekanism:machineblock",
+			Damage: 5s,
+			tag: {
+				recipeType: 5
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -4.0d,
+	y: 7.0d,
+	description: "&cВенера? ммм, там опаснее чем кажется&c",
+	text: [
+		"Наверно.. конец сборки?"
+	],
+	dependencies: [
+		"6ad013ee"
+	],
+	size: 2.0d,
+	tasks: [{
+		uid: "d4db3274",
+		type: "item",
+		items: [{
+			item: "galacticraftplanets:rocket_t3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

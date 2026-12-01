@@ -1,0 +1,15 @@
+{
+	x: -9.5d,
+	y: 0.5d,
+	shape: "octagon",
+	dependencies: [
+		"ec172fa7"
+	],
+	tasks: [{
+		uid: "7d1ca8bd",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 135"
+		}]
+	}]
+}

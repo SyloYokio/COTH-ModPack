@@ -1,0 +1,20 @@
+{
+	x: 0.5d,
+	y: 6.0d,
+	shape: "diamond",
+	dependencies: [
+		"620ac8ae"
+	],
+	tasks: [{
+		uid: "6f10cb33",
+		type: "kill",
+		icon: "srparasites:itemmobspawner_infplayer",
+		entity: "srparasites:sim_adventurer",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "67e6c7e5",
+		type: "xp_levels",
+		xp_levels: 2
+	}]
+}

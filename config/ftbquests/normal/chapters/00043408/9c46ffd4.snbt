@@ -1,0 +1,17 @@
+{
+	title: "Добро пожаловать в ParasitesEvolution",
+	icon: "srparasites:itemmobspawner_vesta",
+	x: 0.0d,
+	y: 0.0d,
+	text: [
+		"Паразиты - сильные монстры способные эволюционировать, разрушать блоки, заражать других мобов и убивать всё что движется",
+		"                                       ",
+		"",
+		"   "
+	],
+	tasks: [{
+		uid: "c60c79ea",
+		type: "checkmark",
+		title: "Удачи мне!"
+	}]
+}
