@@ -4731,5 +4731,52 @@
       "size": 1716,
       "sha256": "93a2fba44e8cd9316529d3b5fdc5eb42e8b9823cd13791811a1fabf47458ef7a"
     }
+  ],
+  "optionalResourcePacks": [
+    {
+      "id": "srp_minimap_icons",
+      "name": "SRParasites Minimap Icons",
+      "description": "Иконки паразитов на миникарте Xaero",
+      "path": "resourcepacks/Srparasites+Minimap+Icons.zip",
+      "url": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main/resourcepacks/Srparasites%2BMinimap%2BIcons.zip",
+      "sha256": "ade659fb0f619d516811fe441da18dddc019bba598853325ecc8e0494c5bc18b",
+      "defaultSelected": true
+    },
+    {
+      "id": "low_on_fire",
+      "name": "Low Fire 1.12",
+      "description": "Уменьшает пламя на экране при горении",
+      "path": "resourcepacks/LowOnFire_1.12.zip",
+      "url": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main/resourcepacks/LowOnFire_1.12.zip",
+      "sha256": "5f528ac505bb7136fcbfd75d1d5c39f5bebfe34cf159cdb786805c6d5fb6023e",
+      "defaultSelected": true
+    },
+    {
+      "id": "hide_gc_equip",
+      "name": "Hide GC Equipment",
+      "description": "Скрывает громоздкое снаряжение Galacticraft на игроке",
+      "path": "resourcepacks/HideGCequipments.zip",
+      "url": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main/resourcepacks/HideGCequipments.zip",
+      "sha256": "4471fb06858116574047e3b29a816125108f18b820c055cbec61633d49b7c11b",
+      "defaultSelected": false
+    },
+    {
+      "id": "modernity",
+      "name": "Modernity",
+      "description": "Обновлённый стиль текстур",
+      "path": "resourcepacks/Modernity.zip",
+      "url": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main/resourcepacks/Modernity.zip",
+      "sha256": "cc546245f581a82e9186770af6b288561a553284dce38826a6a202ed4fedd765",
+      "defaultSelected": false
+    },
+    {
+      "id": "tzp",
+      "name": "Tissou's Zombie Pack",
+      "description": "Разнообразные текстуры и звуки зомби",
+      "path": "resourcepacks/TZP 1.12.2_2.6.zip",
+      "url": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main/resourcepacks/TZP%201.12.2_2.6.zip",
+      "sha256": "e1551750e9d76ab9ad6f16a3aeb2d92b0efdf9b0f21864e9b5809d3cf6760087",
+      "defaultSelected": false
+    }
   ]
 }
