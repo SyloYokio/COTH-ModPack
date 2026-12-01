@@ -2,7 +2,7 @@
   "name": "Call of the Hive (COTH)",
   "version": "1.0.0",
   "mcVersion": "1.12.2",
-  "generatedAt": "2026-12-01T12:55:23.602Z",
+  "generatedAt": "2026-12-01T14:45:22.868Z",
   "baseUrl": "https://raw.githubusercontent.com/SyloYokio/COTH-ModPack/main",
   "changelog": [
     "HiveRaids: налёты улья с 3 стадии заражения",
@@ -4730,86 +4730,6 @@
       "path": "scripts/thermalGears.zs",
       "size": 1716,
       "sha256": "93a2fba44e8cd9316529d3b5fdc5eb42e8b9823cd13791811a1fabf47458ef7a"
-    },
-    {
-      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
-      "size": 567387,
-      "sha256": "4a61c33c87a7febe7ce898c51ca233683cd1d9854dd8fb7b0d039c88dec2fca2"
-    },
-    {
-      "path": "shaderpacks/Cursed Fog - V1.0.10.zip",
-      "size": 74846,
-      "sha256": "fcb923ece4bdb04e5327c72904c8f656b73a9381bf58436230a69db08a5f3001"
-    },
-    {
-      "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.2.zip",
-      "size": 1584874,
-      "sha256": "96fd64f9058a964d7014933c54f8d5d8833fca0854b20a82f8c772c5838f76d6"
-    },
-    {
-      "path": "shaderpacks/MakeUp-UltraFast-9.3h.zip.txt",
-      "size": 122,
-      "sha256": "d1ee84d5d58a613c94fa6e933c9495e5a18afc08b8e1b8ca79499204471e8ad7"
-    },
-    {
-      "path": "shaderpacks/MakeUp-UltraFast-9.6.zip",
-      "size": 406830,
-      "sha256": "71319ea5d0ad114143ef1c334890e315dbf1eeb2318d6bc35f3e5021fb3c8ba8"
-    },
-    {
-      "path": "shaderpacks/Spooklementary_v2.0.4.zip",
-      "size": 558206,
-      "sha256": "34ae1317940876f42272e3fd8f9ec2be97b2cdfe2eb8aeaf7bf971304d1a168d"
-    },
-    {
-      "path": "shaderpacks/Spooklementary_v2.0.4.zip.txt",
-      "size": 48,
-      "sha256": "9fa905af502767bdafbcb4e629f91d170b99b8b510d1ca2f70ce6ada44aa1a07"
-    },
-    {
-      "path": "resourcepacks/Better_Enderdragon.zip",
-      "size": 43301,
-      "sha256": "5ddf7f7c6d2fcf7667c0f24677e74d57263eefa2c4b5616f151f3d1898718468"
-    },
-    {
-      "path": "resourcepacks/HideGCequipments.zip",
-      "size": 7542,
-      "sha256": "4471fb06858116574047e3b29a816125108f18b820c055cbec61633d49b7c11b"
-    },
-    {
-      "path": "resourcepacks/LowOnFire_1.12.zip",
-      "size": 36602,
-      "sha256": "5f528ac505bb7136fcbfd75d1d5c39f5bebfe34cf159cdb786805c6d5fb6023e"
-    },
-    {
-      "path": "resourcepacks/MandalasGUI_Legacy+Modded_Dakmode_v4.6.zip",
-      "size": 1072505,
-      "sha256": "28e91219060a1129cb71815c1a82f38c24888165d97fee9db8df7e9cf1aac832"
-    },
-    {
-      "path": "resourcepacks/Modernity.zip",
-      "size": 9009866,
-      "sha256": "cc546245f581a82e9186770af6b288561a553284dce38826a6a202ed4fedd765"
-    },
-    {
-      "path": "resourcepacks/shrift-0-standart.zip",
-      "size": 11526,
-      "sha256": "14a5d2339ed803b60987c9382d7049a7da44a67bdc1a1622f7d59ba0997556de"
-    },
-    {
-      "path": "resourcepacks/Srparasites+Minimap+Icons.zip",
-      "size": 1307727,
-      "sha256": "97effbdc66aced269c9e9ecfd10c639801023cf9cf2815550216ca0c0a6fc195"
-    },
-    {
-      "path": "resourcepacks/TZP 1.12.2_2.6.zip",
-      "size": 14172277,
-      "sha256": "e1551750e9d76ab9ad6f16a3aeb2d92b0efdf9b0f21864e9b5809d3cf6760087"
-    },
-    {
-      "path": "resourcepacks/Updated_Engineering_1.12.2_edition.zip",
-      "size": 163159,
-      "sha256": "cd19554aa3cc75c36ae608e5081d3f41e42e3274916af7e2e4ba27c92bec0af9"
     }
   ]
 }
